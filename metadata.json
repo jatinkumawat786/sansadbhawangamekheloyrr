@@ -1,0 +1,8 @@
+{
+  "name": "SANSAD: Sovereign Power Simulator",
+  "description": "An Indian parliamentary democracy, election, governance, and realpolitik strategy command simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
